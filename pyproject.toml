@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wdb-finance-news"
+version = "0.1.0"
+description = "Offline-capable finance news web data collection pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+wdb-pipeline = "app.cli:main"
+pytest = "app.pytest_shim:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

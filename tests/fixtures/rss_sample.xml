@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Finance Feed</title>
+    <item>
+      <title>MSFT beats expectations in cloud segment</title>
+      <description>Microsoft reports growth and profit expansion. $MSFT sentiment improved.</description>
+      <link>https://example.com/rss/msft-cloud</link>
+      <pubDate>Mon, 03 Feb 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>TSLA shares rally after strong earnings</title>
+      <description>Duplicate story from RSS to test dedup.</description>
+      <link>https://example.com/api/tesla-q4</link>
+      <pubDate>Mon, 03 Feb 2026 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

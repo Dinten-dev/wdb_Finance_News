@@ -1,0 +1,16 @@
+{
+  "articles": [
+    {
+      "url": "https://example.com/api/tesla-q4",
+      "title": "TSLA shares rally after strong earnings",
+      "body": "Tesla posted strong growth and beat estimates. Analysts remain bullish on TSLA.",
+      "published_at": "2026-02-01T10:00:00Z"
+    },
+    {
+      "url": "https://example.com/api/apple-risk",
+      "title": "NASDAQ:AAPL faces lawsuit risk",
+      "body": "AAPL may see decline due to legal risk and weak guidance.",
+      "published_at": "2026-02-02T12:30:00Z"
+    }
+  ]
+}
